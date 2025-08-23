@@ -15,3 +15,10 @@
 Example: <br>
 First sentence <br>
 Second sentence.
+---
+## Text Styles
+> Different text styles depend 
+### Italic: *Hello World*
+### Bold: **Hello World**
+### Bold + Italic: ___Hello World___
+### Strikethrough: ~~Hello World~~
